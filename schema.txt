@@ -1,0 +1,69 @@
+Website Architecture & Complete Service Catalog
+Sitemap and Directory Structure Blueprint for indialegaldesk.in
+This blueprint outlines the complete functional sitemap and foundational catalog matrix.
+1. Visual Information Architecture & Routing
+indialegaldesk.in (Root Domain Home)
+  └── Global Header Navigation Structure (Mega Menus)
+        ├── Business Registration
+        ├── Tax & Compliance
+        ├── Trademark & Intellectual Property
+        ├── Legal Documentation & Deeds
+        └── Interactive Free Web Tools
+  └── Core Public Service Directories (Dedicated SEO Landers)
+        ├── Tier Pricing Interface (Standard / Premium / Plus Packages)
+        ├── Sticky Quick-Capture Expert Lead Lead Box Form
+        └── Dynamic Government Required Document KYC Checklists
+  └── Smart E-Commerce Order Checkout Sequence
+        └── Package Choice ──► Lead Capturing ──► Core Meta Intake ──► Payment Gateway
+  └── Authenticated Client Portal Workspace Ecosystem
+        ├── Operational Order Live Milestone Progress Timelines
+        ├── Secure Document Vault Storage (Uploads, Verification States, Rejection Loops)
+        └── Unified Support Helpdesk In-App Chat Console Interface
+2. Comprehensive Site Page Directory & Service Clusters
+A. Business & Corporate Registration Cluster
+Private Limited Company Incorporation Page
+Limited Liability Partnership (LLP) Registration Page
+One Person Company (OPC) Registration Page
+Sole Proprietorship Firm Registration Landing Page
+Partnership Firm Setup & Registration Page
+Section 8 Company (NGO) Establishment Page
+Nidhi Company Registration Page
+Producer Company Structural Setup Page
+B. Tax, Licensing, & Government Enrollment Cluster
+GST Registration Landing Page (Normal & Composition Schemes)
+Casual / Foreign Taxable Person GST Registration Page
+Import Export Code (IEC) Issuance Page
+MSME / Udyam Registration Page
+FSSAI Food License Processing Page (Basic, State, Central)
+Professional Tax (PT) Corporate Enrollment Page
+Shops & Establishment Act License Page (Gumasta)
+Digital Signature Certificate (DSC) Procurement Page
+C. Ongoing Compliance & Annual Filing Cluster
+Monthly / Quarterly GST Return Filing Portal (GSTR-1, GSTR-3B)
+Personal Income Tax Return (ITR) Filing Services (ITR-1 to ITR-3)
+Corporate Income Tax Return Filing Portal (ITR-6)
+TDS / TCS Quarterly Compliance & Return Filing Page
+ROC Annual Compliance Submission Page (Form AOC-4 & MGT-7)
+LLP Annual Compliance Filing Module (Form 8 & Form 11)
+Company Winding Up & Official Strike-Off Services
+D. Intellectual Property (IP) Management Cluster
+Trademark Registration Page (Individuals, Startups, and Corporate Entities)
+Official Trademark Objection Reply Filing Portal
+Trademark Legal Hearing Representation Booking Page
+Trademark Assignment, Transfer & Renewal Services Page
+Copyright Registration Page (Software, Literary, & Artistic Assets)
+Provisional Patent Application Architecture Page
+E. Legal Documentation & Corporate Deeds Cluster
+Non-Disclosure Agreement (NDA) Custom Drafting Page
+Employment Contract & Official Offer Letter Generation Page
+Partnership Deed Structuring & Drafting Page
+Commercial Property Lease & Rent Agreement Drafting Page
+Website Terms of Service & Privacy Policy Automated Generator
+Share Purchase & Shareholders' Agreement (SHA) Design Page
+F. Core Utility, Infrastructure & Value-Add Pages
+Primary Corporate Homepage (Featuring multi-step global service lead router)
+Corporate Institutional History & About Us Page
+Contact Us Hub (Integrated support tickets, emails, office address locators)
+Careers & Professional Affiliate Network Portal (CA/CS partnership onboarding)
+Free Interactive Value-Add SEO Drivers: GST Calculator, HSN/SAC Directory Lookup Engine, MCA Company Name Availability Checker, Income Tax Slab Evaluator Module
+Legal Framework Disclosures: Terms of Service, Platform Privacy Policy, Strict Automated Refund & Billing Dispute Management Rules

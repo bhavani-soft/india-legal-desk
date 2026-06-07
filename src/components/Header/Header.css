@@ -1,0 +1,218 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-color);
+  z-index: 1000;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.header-logo .logo-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  letter-spacing: -0.5px;
+}
+
+.header-nav {
+  display: none;
+  height: 100%;
+}
+
+@media (min-width: 1024px) {
+  .header-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+.nav-item-wrapper {
+  position: static; /* For mega menu */
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  background: none;
+  border: none;
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: color 0.2s, background-color 0.2s;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  color: var(--primary-color);
+  background-color: var(--secondary-color);
+}
+
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  /* Delay visibility hidden by 0.3s when hover is lost to allow diagonal mouse movement */
+  transition: opacity 0.2s ease-out, transform 0.2s ease-out, visibility 0s linear 0.3s;
+}
+
+/* Invisible bridge to catch diagonal mouse movements between nav item and menu */
+.mega-menu::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  background: transparent;
+}
+
+.nav-item-wrapper:hover .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  /* No delay when showing the menu */
+  transition: opacity 0.2s ease-out, transform 0.2s ease-out, visibility 0s linear 0s;
+}
+
+.nav-item-wrapper:hover .nav-chevron {
+  transform: rotate(180deg);
+}
+
+.nav-chevron {
+  transition: transform 0.2s;
+}
+
+.mega-menu-inner {
+  display: flex;
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: 300px;
+}
+
+.mega-menu-sidebar {
+  flex: 0 0 300px;
+  background-color: #f8fafc; /* Very light slate */
+  padding: 2.5rem 2rem;
+  border-right: 1px solid var(--border-color);
+}
+
+.mega-menu-sidebar h4 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.mega-menu-sidebar p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.mega-menu-content {
+  flex: 1;
+  padding: 2.5rem 3rem;
+}
+
+.mega-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem 2rem;
+}
+
+.mega-menu-link {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.mega-menu-link:hover {
+  color: var(--primary-color);
+}
+
+.mega-menu-link:hover .link-text {
+  transform: translateX(4px);
+}
+
+.mega-menu.force-hide {
+  display: none !important;
+}
+
+.mega-menu-link .link-text {
+  position: relative;
+}
+
+.mega-menu-link:hover .link-text::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-color);
+  border-radius: 2px;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.icon-btn:hover {
+  color: var(--hover-color);
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.login-btn {
+  font-size: 0.85rem;
+  padding: 0.5rem 1.25rem;
+}

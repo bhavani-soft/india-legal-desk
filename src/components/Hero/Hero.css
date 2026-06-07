@@ -1,0 +1,129 @@
+.hero-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  background: radial-gradient(circle at top center, #f0f4ff 0%, var(--bg-white) 60%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 3rem;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--primary-color) 0%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-btn {
+  font-size: 1.125rem;
+  padding: 1rem 2rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 86, 179, 0.3);
+}
+
+.arrow {
+  margin-left: 0.5rem;
+  transition: transform 0.2s;
+}
+
+.hero-btn:hover .arrow {
+  transform: translateX(4px);
+}
+
+.hero-quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.quick-link-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+  min-width: 200px;
+  text-align: left;
+}
+
+.quick-link-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-color: #bae6fd;
+}
+
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.quick-link-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.quick-link-text strong {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.quick-link-text small {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+/* Colors for specific icons */
+.startup-bg { background-color: #eef2ff; }
+.startup-icon { color: #4f46e5; }
+
+.gst-bg { background-color: #ecfdf5; }
+.gst-icon { color: #10b981; }
+
+.mca-bg { background-color: #f5f3ff; }
+.mca-icon { color: #8b5cf6; }
+
+.tax-bg { background-color: #fffbeb; }
+.tax-icon { color: #f59e0b; }
+
+.tm-bg { background-color: #fef2f2; }
+.tm-icon { color: #ef4444; }
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+}

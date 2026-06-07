@@ -1,0 +1,76 @@
+.logo-section {
+  padding: 4rem 0;
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.logo-carousel-wrap {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Gradient masks for smooth fade out at edges */
+.logo-carousel-wrap::before,
+.logo-carousel-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.logo-carousel-wrap::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg-white) 0%, transparent 100%);
+}
+
+.logo-carousel-wrap::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg-white) 0%, transparent 100%);
+}
+
+.logo-track {
+  display: flex;
+  width: calc(200px * 24); /* Item width * total items (original + duplicated) */
+  animation: scroll 40s linear infinite;
+}
+
+.logo-track:hover {
+  animation-play-state: paused;
+}
+
+.logo-item {
+  width: 200px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0 1rem;
+}
+
+.logo-placeholder {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #94a3b8; /* Slate 400 */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.logo-item:hover .logo-placeholder {
+  color: var(--text-primary);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-200px * 12)); /* Move exactly half the track width to reset seamlessly */
+  }
+}

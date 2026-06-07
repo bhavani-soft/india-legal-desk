@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #0056b3; /* A professional blue */
+  --secondary-color: #f8f9fa; /* Light gray background */
+  --text-primary: #18181b; /* Zinc 900 */
+  --text-secondary: #64748b; /* Lighter slate text */
+  --border-color: #e2e8f0;
+  --bg-white: #ffffff;
+  --hover-color: #0284c7; /* Lighter blue for hover */
+  
+  --header-height: 70px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg-white);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+.main-content {
+  padding-top: var(--header-height);
+  min-height: calc(100vh - 300px);
+}
+
+.service-hero {
+  padding: 5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.service-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+.service-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 5rem 1.5rem 8rem; /* Add significant padding top and bottom */
+}
+
+@media (min-width: 768px) {
+  .service-content {
+    flex-direction: row;
+  }
+}
+
+.content-main {
+  flex: 2;
+}
+
+.content-main h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.content-main h3 {
+  font-size: 1.4rem;
+  margin: 2rem 0 1rem;
+}
+
+.content-sidebar {
+  flex: 1;
+}
+
+/* Layout Classes */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 500;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: var(--hover-color);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: var(--text-primary);
+  padding: 0.5rem 1rem;
+  border-radius: 9999px; /* Pill shape */
+  font-weight: 600;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
